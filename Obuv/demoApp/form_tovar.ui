@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>970</width>
+    <height>646</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QHBoxLayout" name="horizontalLayout">
+   <item alignment="Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignVCenter">
+    <widget class="QWidget" name="widget" native="true">
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <widget class="QLabel" name="redactor_lbl">
+        <property name="font">
+         <font>
+          <pointsize>24</pointsize>
+         </font>
+        </property>
+        <property name="text">
+         <string>Редактор товаров</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignBottom|Qt::AlignmentFlag::AlignHCenter</set>
+        </property>
+        <property name="margin">
+         <number>6</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="tovar_name_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Наименование товара</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="tovar_description_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Описание товара</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="category_cb">
+        <property name="currentText">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Категория товара</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="supplier_cb">
+        <property name="currentText">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Поставщик</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="proizv_cb">
+        <property name="currentText">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Производитель</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="tovar_price_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Цена</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="unit_cb">
+        <property name="currentText">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Единица измерения</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="tovar_in_stock_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Количество на складе</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="current_discount_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Скидка</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="id_tovar_le">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>ID Товара</string>
+        </property>
+       </widget>
+      </item>
+      <item alignment="Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignVCenter">
+       <widget class="QLabel" name="photo_lbl">
+        <property name="minimumSize">
+         <size>
+          <width>150</width>
+          <height>100</height>
+         </size>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>150</width>
+          <height>150</height>
+         </size>
+        </property>
+        <property name="frameShape">
+         <enum>QFrame::Shape::Box</enum>
+        </property>
+        <property name="text">
+         <string>Место для фото</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="load_photo_btn">
+        <property name="text">
+         <string>Загрузить фото</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="save_btn">
+        <property name="text">
+         <string>Сохранить</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="remove_btn">
+        <property name="text">
+         <string>Удалить</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="back_btn">
+        <property name="text">
+         <string>Назад</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
